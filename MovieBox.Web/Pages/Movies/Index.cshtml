@@ -1,0 +1,55 @@
+﻿@page
+@model MovieBox.Web.Pages.Movies.IndexModel
+@{
+}
+
+<h1>Movies here!</h1>
+
+<form>
+    <input asp-for="Title" placeholder="Search on title" />
+    <input type="submit" value="Search" />
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Image</th>
+            <th>Title</th>
+            <th>Genre</th>
+            <th>Director</th>
+            <th>Description</th>
+            <th>Star</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Director != null)
+        {
+            foreach (var movie in Model.Movies)
+            //.Where(a => a.Director.Name
+            //.Contains(Model.Director, StringComparison.InvariantCultureIgnoreCase)))
+
+            {
+                <tr>
+                    <td><img data-toggle="popover-hover" data-width="250" data-img="/Images/@(movie.Id).jpg"
+                    width="30" src="~/Images/@(movie.Id).jpg" /></td>
+                    <td><a href="/MovieInfo/@movie.Id"> @movie.Title</a></td>
+                    <td><a href="/Movies?Genre=@movie.Genre">@movie.Genre</a></td>
+                    <td><a href="/Movies?Director=@movie.Director.Name">@movie.Director.Name</a></td>
+                    <td><a href="/Movies?Star=@movie.Star.Name">@movie.Star.Name</a></td>
+                    <td>@movie.Description</td>
+                </tr>
+            }
+        }
+        else
+        {
+            Response.Redirect("/Movies/Index");
+        }
+    </tbody>
+</table>
+
+
+
+
+
+
+

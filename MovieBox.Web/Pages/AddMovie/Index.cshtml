@@ -1,0 +1,21 @@
+﻿@page
+@inject MovieBox.Core.Interfaces.Services.IDirectorsService _directorsService
+@inject MovieBox.Core.Interfaces.Services.IStarsService _starsService
+@model MovieBox.Web.Pages.AddMovie.IndexModel
+@{
+}
+
+<h3>Add a new movie here</h3>
+<form method="post">
+    <input type="hidden" asp-for="NewMovie.Id" />
+    <input asp-for="NewMovie.Title" placeholder="Title" />
+    <select asp-for="NewMovie.Genre" asp-items="Html.GetEnumSelectList<MovieBox.Core.Models.Genre>()"></select>
+    <input asp-for="NewMovie.Description" placeholder="Description" />
+    <input asp-for="NewMovie.Star.Name" placeholder="Actor/Actress" />
+    <input asp-for="NewMovie.Director.Name" placeholder="Director" />
+    <input asp-for="NewMovie.Production" placeholder="Production" />
+    <input asp-for="NewMovie.ReleaseDate" placeholder="Release date" />
+
+    <button type="submit">Submit</button>
+    <div asp-validation-summary="All"></div>
+</form>

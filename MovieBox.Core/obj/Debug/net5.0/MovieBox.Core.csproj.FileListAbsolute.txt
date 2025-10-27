@@ -1,0 +1,12 @@
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\bin\Debug\net5.0\MovieBox.Core.deps.json
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\bin\Debug\net5.0\MovieBox.Core.dll
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\bin\Debug\net5.0\ref\MovieBox.Core.dll
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\bin\Debug\net5.0\MovieBox.Core.pdb
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\MovieBox.Core.csprojAssemblyReference.cache
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\MovieBox.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\MovieBox.Core.AssemblyInfoInputs.cache
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\MovieBox.Core.AssemblyInfo.cs
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\MovieBox.Core.csproj.CoreCompileInputs.cache
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\MovieBox.Core.dll
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\ref\MovieBox.Core.dll
+C:\Users\mille\source\repos\MovieBox\MovieBox.Core\obj\Debug\net5.0\MovieBox.Core.pdb

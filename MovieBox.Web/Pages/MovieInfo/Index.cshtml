@@ -1,0 +1,34 @@
+﻿@page "{id}"
+@model MovieBox.Web.Pages.MovieInfo.IndexModel
+@{
+}
+
+<h4>@Model.Movie.Title</h4>
+
+<table>
+    <thead>
+        <tr>
+            <th>Image</th>
+            <th>Title</th>
+            <th>Genre</th>
+            <th>Release year</th>
+            <th>Director</th>
+            <th>Production</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img data-toggle="popover-hover" data-width="250" data-img="/Images/@(Model.Movie.Id).jpg"
+                     width="30" src="~/Images/@(Model.Movie.Id).jpg" />
+            </td>
+            <td>@Model.Movie.Title</td>
+            <td>@Model.Movie.Genre</td>
+            <td>@Model.Movie.ReleaseDate</td>
+            <td>@Model.Movie.Director</td>
+            <td>@Model.Movie.Production</td>
+            <td>@Model.Movie.Description</td>
+        </tr>
+    </tbody>
+</table>
